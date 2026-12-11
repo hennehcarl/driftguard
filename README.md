@@ -1,13 +1,11 @@
 # driftguard
 
-Zero-dependency API contract drift and frontend reference impact CLI.
+Zero-dependency API contract drift detector and frontend symbol impact scanner.
 
-## What It Checks
-- **Removed fields** (`FAIL`)
-- **Type changes** across payload/contract shapes (`FAIL` on incompatible types, `WARN` on nullability shifts)
-- **Added fields** (`PASS`)
-- **Frontend impact scan** (`--frontend ./src`) showing where removed or type-changed field names appear in code
+## Quick Try
 
-## Usage
-    driftguard before.json after.json --frontend ./src
-    driftguard before.json after.json --json
+```bash
+pip install git+[https://github.com/hennehcarl/driftguard.git](https://github.com/hennehcarl/driftguard.git)
+driftguard before.json after.json --frontend ./src
+driftguard before.json after.json --json
+```
